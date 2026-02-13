@@ -23,3 +23,27 @@ persist.vendor.ov13855_sunny.light.lux=370
 persist.vendor.ov13855_sunny.low.lux=385
 persist.vendor.s5k3l8_ofilm.light.lux=367
 persist.vendor.s5k3l8_ofilm.low.lux=379
+
+# Bluetooth
+persist.vendor.btstack.enable.lpa=true
+persist.vendor.btstack.enable.twsplus=true
+
+# Display
+ro.vendor.display.sensortype=2
+ro.vendor.display.svi=1
+
+# Media
+debug.stagefright.ccodec=1
+
+# Perf
+ro.vendor.extension_library=libqti-perfd-client.so
+
+# Radio
+persist.vendor.radio.add_power_save=1
+persist.vendor.radio.atfwd.start=true
+
+# Sensors
+persist.vendor.sensors.enable.mag_filter=true
+
+# Zygote
+zygote.critical_window.minute=10
