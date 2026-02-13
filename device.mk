@@ -33,6 +33,11 @@ DEVICE_PACKAGE_OVERLAYS += \
     $(DEVICE_PATH)/overlay \
     $(DEVICE_PATH)/overlay-lineage
 
+# Android 16 QPR1 Packages
+PRODUCT_PACKAGES += \
+    DesktopMode \
+    Material3Expressive
+
 # Ramdisk
 PRODUCT_PACKAGES += \
     fstab.qcom \
