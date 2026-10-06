@@ -12,9 +12,6 @@ DEVICE_PATH := device/xiaomi/whyred
 BUILD_BROKEN_DUP_RULES := true
 BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
 
-# Android 16 specific flags
-TARGET_ENFORCES_EDGE_TO_EDGE := true
-
 # Boot animation
 TARGET_SCREEN_HEIGHT := 2160
 TARGET_SCREEN_WIDTH := 1080
@@ -42,11 +39,7 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/rootdir/etc/fstab.qcom
 
 # Security patch level
-VENDOR_SECURITY_PATCH := 2025-02-01
-
-# Verified Boot
-BOARD_AVB_ENABLE := true
-BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --flags 3
+VENDOR_SECURITY_PATCH := 2018-11-01
 
 # Inherit the proprietary files
 include vendor/xiaomi/whyred/BoardConfigVendor.mk

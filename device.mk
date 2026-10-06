@@ -18,15 +18,15 @@ BOARD_HAVE_IR := true
 # FM
 BOARD_HAVE_QCOM_FM := true
 
-# Gatekeeper HAL (AIDL)
+# Gatekeeper HAL
 PRODUCT_PACKAGES += \
-    android.hardware.gatekeeper-service.default
+    android.hardware.gatekeeper@1.0-impl \
+    android.hardware.gatekeeper@1.0-service
 
-# KeyMint (AIDL - replaces Keymaster)
+# Keymaster
 PRODUCT_PACKAGES += \
-    android.hardware.security.keymint-service \
-    android.hardware.security.sharedsecret-service \
-    android.hardware.security.secureclock-service
+    android.hardware.keymaster@3.0-impl \
+    android.hardware.keymaster@3.0-service
 
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += \
@@ -46,15 +46,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
-# Treble
-PRODUCT_FULL_TREBLE_OVERRIDE := true
-
-# VNDK
-PRODUCT_USE_VNDK_OVERRIDE := true
-
-# USB (AIDL)
+# USB
 PRODUCT_PACKAGES += \
-    android.hardware.usb-service.basic
+    android.hardware.usb@1.3-service.basic
 
 # Wifi
 PRODUCT_PACKAGES += \
